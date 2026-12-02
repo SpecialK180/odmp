@@ -1,0 +1,14 @@
+{
+    "protocol": "odmp/1",
+    "type": "match.deleted",
+    "sent_at": "2026-11-12T20:10:00Z",
+    "source": {
+        "client": "odmp-reference-sim",
+        "version": "1.0.0",
+        "device": "board-4"
+    },
+    "payload": {
+        "match_id": "d0dbe915-091d-400b-98ee-7f27f0791303",
+        "revision": 8
+    }
+}

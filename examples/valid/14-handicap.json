@@ -1,0 +1,614 @@
+{
+    "protocol": "odmp/1",
+    "type": "match.completed",
+    "sent_at": "2026-11-12T19:45:00Z",
+    "source": {
+        "client": "odmp-reference-sim",
+        "version": "1.0.0",
+        "device": "board-4"
+    },
+    "payload": {
+        "match_id": "aab32389-22bc-425a-af60-6eb525ffdc56",
+        "revision": 1,
+        "played_at": "2026-11-12T19:00:00Z",
+        "ended_at": "2026-11-12T19:45:00Z",
+        "detail_level": "throws",
+        "game": {
+            "legs_to_win": 2,
+            "start_score": 501,
+            "in": "straight",
+            "out": "double",
+            "bull": "25_50",
+            "format": "best_of",
+            "max_legs": null,
+            "sets_to_win": null,
+            "max_rounds": null
+        },
+        "sides": [
+            {
+                "side": 1,
+                "players": [
+                    {
+                        "name": "Jane Doe"
+                    }
+                ],
+                "start_score": 401
+            },
+            {
+                "side": 2,
+                "players": [
+                    {
+                        "name": "John Doe"
+                    }
+                ]
+            }
+        ],
+        "result": {
+            "outcome": "won",
+            "winner_side": 1,
+            "legs": [
+                2,
+                0
+            ],
+            "sets": null,
+            "set_scores": null,
+            "set_winners": null
+        },
+        "legs": [
+            {
+                "leg": 1,
+                "set": null,
+                "starter_side": 1,
+                "winner_side": 1,
+                "ended_by": "checkout",
+                "visits": [
+                    {
+                        "side": 1,
+                        "player": {
+                            "name": "Jane Doe"
+                        },
+                        "score": 70,
+                        "remaining": 331,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "S5",
+                                "score": 5
+                            },
+                            {
+                                "sector": "S5",
+                                "score": 5
+                            },
+                            {
+                                "sector": "T20",
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "name": "John Doe"
+                        },
+                        "score": 100,
+                        "remaining": 401,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            },
+                            {
+                                "sector": "T20",
+                                "score": 60
+                            },
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "name": "Jane Doe"
+                        },
+                        "score": 125,
+                        "remaining": 206,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "S5",
+                                "score": 5
+                            },
+                            {
+                                "sector": "T20",
+                                "score": 60
+                            },
+                            {
+                                "sector": "T20",
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "name": "John Doe"
+                        },
+                        "score": 121,
+                        "remaining": 280,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "T20",
+                                "score": 60
+                            },
+                            {
+                                "sector": "S1",
+                                "score": 1
+                            },
+                            {
+                                "sector": "T20",
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "name": "Jane Doe"
+                        },
+                        "score": 100,
+                        "remaining": 106,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            },
+                            {
+                                "sector": "T20",
+                                "score": 60
+                            },
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "name": "John Doe"
+                        },
+                        "score": 100,
+                        "remaining": 180,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            },
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            },
+                            {
+                                "sector": "T20",
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "name": "Jane Doe"
+                        },
+                        "score": 93,
+                        "remaining": 13,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "T20",
+                                "score": 60
+                            },
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            },
+                            {
+                                "sector": "S13",
+                                "score": 13
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "name": "John Doe"
+                        },
+                        "score": 11,
+                        "remaining": 169,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "S1",
+                                "score": 1
+                            },
+                            {
+                                "sector": "S5",
+                                "score": 5
+                            },
+                            {
+                                "sector": "S5",
+                                "score": 5
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "name": "Jane Doe"
+                        },
+                        "score": 0,
+                        "remaining": 13,
+                        "bust": true,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "S14",
+                                "score": 14
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "name": "John Doe"
+                        },
+                        "score": 81,
+                        "remaining": 88,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "T20",
+                                "score": 60
+                            },
+                            {
+                                "sector": "S1",
+                                "score": 1
+                            },
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "name": "Jane Doe"
+                        },
+                        "score": 0,
+                        "remaining": 13,
+                        "bust": true,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "S11",
+                                "score": 11
+                            },
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "name": "John Doe"
+                        },
+                        "score": 82,
+                        "remaining": 6,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "T20",
+                                "score": 60
+                            },
+                            {
+                                "sector": "S11",
+                                "score": 11
+                            },
+                            {
+                                "sector": "S11",
+                                "score": 11
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "name": "Jane Doe"
+                        },
+                        "score": 13,
+                        "remaining": 0,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "S11",
+                                "score": 11
+                            },
+                            {
+                                "sector": "None",
+                                "score": 0
+                            },
+                            {
+                                "sector": "D1",
+                                "score": 2
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "leg": 2,
+                "set": null,
+                "starter_side": 2,
+                "winner_side": 1,
+                "ended_by": "checkout",
+                "visits": [
+                    {
+                        "side": 2,
+                        "player": {
+                            "name": "John Doe"
+                        },
+                        "score": 100,
+                        "remaining": 401,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            },
+                            {
+                                "sector": "T20",
+                                "score": 60
+                            },
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "name": "Jane Doe"
+                        },
+                        "score": 121,
+                        "remaining": 280,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "S1",
+                                "score": 1
+                            },
+                            {
+                                "sector": "T20",
+                                "score": 60
+                            },
+                            {
+                                "sector": "T20",
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "name": "John Doe"
+                        },
+                        "score": 100,
+                        "remaining": 301,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            },
+                            {
+                                "sector": "T20",
+                                "score": 60
+                            },
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "name": "Jane Doe"
+                        },
+                        "score": 60,
+                        "remaining": 220,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            },
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            },
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "name": "John Doe"
+                        },
+                        "score": 81,
+                        "remaining": 220,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "T20",
+                                "score": 60
+                            },
+                            {
+                                "sector": "S1",
+                                "score": 1
+                            },
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "name": "Jane Doe"
+                        },
+                        "score": 140,
+                        "remaining": 80,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "T20",
+                                "score": 60
+                            },
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            },
+                            {
+                                "sector": "T20",
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "name": "John Doe"
+                        },
+                        "score": 26,
+                        "remaining": 194,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            },
+                            {
+                                "sector": "S1",
+                                "score": 1
+                            },
+                            {
+                                "sector": "S5",
+                                "score": 5
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "name": "Jane Doe"
+                        },
+                        "score": 41,
+                        "remaining": 39,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            },
+                            {
+                                "sector": "S1",
+                                "score": 1
+                            },
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "name": "John Doe"
+                        },
+                        "score": 45,
+                        "remaining": 149,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "sector": "S5",
+                                "score": 5
+                            },
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            },
+                            {
+                                "sector": "S20",
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "name": "Jane Doe"
+                        },
+                        "score": 39,
+                        "remaining": 0,
+                        "bust": false,
+                        "darts_thrown": 2,
+                        "darts": [
+                            {
+                                "sector": "S19",
+                                "score": 19
+                            },
+                            {
+                                "sector": "D10",
+                                "score": 20
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

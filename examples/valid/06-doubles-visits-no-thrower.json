@@ -1,0 +1,314 @@
+{
+    "protocol": "odmp/1",
+    "type": "match.completed",
+    "sent_at": "2026-11-12T19:45:00Z",
+    "source": {
+        "client": "bridge-adapter",
+        "version": "1.0.0",
+        "device": "board-4"
+    },
+    "payload": {
+        "match_id": "faeac4e1-eef3-47c2-ab7b-0a3821e6c667",
+        "revision": 1,
+        "played_at": "2026-11-12T19:00:00Z",
+        "ended_at": "2026-11-12T19:45:00Z",
+        "detail_level": "visits",
+        "game": {
+            "start_score": 501,
+            "in": "straight",
+            "out": "double",
+            "bull": "25_50",
+            "format": "best_of",
+            "legs_to_win": 3,
+            "max_legs": null,
+            "sets_to_win": null,
+            "max_rounds": null
+        },
+        "sides": [
+            {
+                "side": 1,
+                "players": [
+                    {
+                        "name": "Jane Doe"
+                    },
+                    {
+                        "name": "Richard Roe"
+                    }
+                ]
+            },
+            {
+                "side": 2,
+                "players": [
+                    {
+                        "name": "John Doe"
+                    },
+                    {
+                        "name": "Jane Roe"
+                    }
+                ]
+            }
+        ],
+        "result": {
+            "outcome": "won",
+            "winner_side": 1,
+            "legs": [
+                3,
+                0
+            ],
+            "sets": null,
+            "set_scores": null,
+            "set_winners": null
+        },
+        "legs": [
+            {
+                "leg": 1,
+                "set": null,
+                "starter_side": 1,
+                "winner_side": 1,
+                "ended_by": "checkout",
+                "visits": [
+                    {
+                        "side": 1,
+                        "score": 81,
+                        "remaining": 420,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 2,
+                        "score": 100,
+                        "remaining": 401,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 1,
+                        "score": 140,
+                        "remaining": 280,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 2,
+                        "score": 140,
+                        "remaining": 261,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 1,
+                        "score": 121,
+                        "remaining": 159,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 2,
+                        "score": 100,
+                        "remaining": 161,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 1,
+                        "score": 139,
+                        "remaining": 20,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 2,
+                        "score": 60,
+                        "remaining": 101,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 1,
+                        "score": 20,
+                        "remaining": 0,
+                        "bust": false,
+                        "darts_thrown": 1
+                    }
+                ]
+            },
+            {
+                "leg": 2,
+                "set": null,
+                "starter_side": 2,
+                "winner_side": 1,
+                "ended_by": "checkout",
+                "visits": [
+                    {
+                        "side": 2,
+                        "score": 41,
+                        "remaining": 460,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 1,
+                        "score": 140,
+                        "remaining": 361,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 2,
+                        "score": 100,
+                        "remaining": 360,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 1,
+                        "score": 100,
+                        "remaining": 261,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 2,
+                        "score": 100,
+                        "remaining": 260,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 1,
+                        "score": 85,
+                        "remaining": 176,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 2,
+                        "score": 140,
+                        "remaining": 120,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 1,
+                        "score": 100,
+                        "remaining": 76,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 2,
+                        "score": 81,
+                        "remaining": 39,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 1,
+                        "score": 76,
+                        "remaining": 0,
+                        "bust": false,
+                        "darts_thrown": 2
+                    }
+                ]
+            },
+            {
+                "leg": 3,
+                "set": null,
+                "starter_side": 1,
+                "winner_side": 1,
+                "ended_by": "checkout",
+                "visits": [
+                    {
+                        "side": 1,
+                        "score": 81,
+                        "remaining": 420,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 2,
+                        "score": 22,
+                        "remaining": 479,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 1,
+                        "score": 45,
+                        "remaining": 375,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 2,
+                        "score": 100,
+                        "remaining": 379,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 1,
+                        "score": 125,
+                        "remaining": 250,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 2,
+                        "score": 81,
+                        "remaining": 298,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 1,
+                        "score": 140,
+                        "remaining": 110,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 2,
+                        "score": 140,
+                        "remaining": 158,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 1,
+                        "score": 80,
+                        "remaining": 30,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 2,
+                        "score": 81,
+                        "remaining": 77,
+                        "bust": false,
+                        "darts_thrown": 3
+                    },
+                    {
+                        "side": 1,
+                        "score": 30,
+                        "remaining": 0,
+                        "bust": false,
+                        "darts_thrown": 2
+                    }
+                ]
+            }
+        ],
+        "checkout_stats": [
+            {
+                "side": 1,
+                "checkout_attempts": 10,
+                "checkout_hits": 3
+            },
+            {
+                "side": 2,
+                "checkout_attempts": 8,
+                "checkout_hits": 0
+            }
+        ]
+    }
+}

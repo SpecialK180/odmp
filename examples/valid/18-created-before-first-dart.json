@@ -1,0 +1,57 @@
+{
+    "protocol": "odmp/1",
+    "type": "match.updated",
+    "sent_at": "2026-11-12T19:00:00Z",
+    "source": {
+        "client": "odmp-reference-sim",
+        "version": "1.0.0",
+        "device": "board-4"
+    },
+    "payload": {
+        "match_id": "6f4922f4-5568-461a-8cdf-4ad2299f6d23",
+        "revision": 1,
+        "played_at": "2026-11-12T19:00:00Z",
+        "detail_level": "throws",
+        "game": {
+            "start_score": 501,
+            "in": "straight",
+            "out": "double",
+            "bull": "25_50",
+            "format": "best_of",
+            "legs_to_win": 3,
+            "max_legs": null,
+            "sets_to_win": null,
+            "max_rounds": null
+        },
+        "sides": [
+            {
+                "side": 1,
+                "players": [
+                    {
+                        "name": "Jane Doe"
+                    }
+                ]
+            },
+            {
+                "side": 2,
+                "players": [
+                    {
+                        "name": "John Doe"
+                    }
+                ]
+            }
+        ],
+        "result": {
+            "outcome": "in_progress",
+            "winner_side": null,
+            "legs": [
+                0,
+                0
+            ],
+            "sets": null,
+            "set_scores": null,
+            "set_winners": null
+        },
+        "legs": []
+    }
+}

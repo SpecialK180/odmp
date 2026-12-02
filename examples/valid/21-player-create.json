@@ -1,0 +1,14 @@
+{
+    "protocol": "odmp/1",
+    "type": "player.create",
+    "sent_at": "2026-11-12T19:03:00Z",
+    "source": {
+        "client": "example-sender",
+        "version": "1.0.0",
+        "device": "board-4"
+    },
+    "payload": {
+        "name": "Jane Doe",
+        "external_id": "scorer-7"
+    }
+}

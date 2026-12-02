@@ -1,0 +1,1079 @@
+{
+    "protocol": "odmp/1",
+    "type": "match.completed",
+    "sent_at": "2026-11-12T19:45:00Z",
+    "source": {
+        "client": "example-sender",
+        "version": "1.0.0",
+        "device": "board-4"
+    },
+    "payload": {
+        "match_id": "b6d767d2-f8ed-4d21-a44b-0e5886680cb9",
+        "revision": 1,
+        "played_at": "2026-11-12T19:00:00Z",
+        "ended_at": "2026-11-12T19:45:00Z",
+        "detail_level": "throws",
+        "game": {
+            "start_score": 501,
+            "in": "straight",
+            "out": "double",
+            "bull": "25_50",
+            "format": "best_of",
+            "legs_to_win": 3,
+            "max_legs": null,
+            "sets_to_win": null,
+            "max_rounds": null
+        },
+        "sides": [
+            {
+                "side": 1,
+                "players": [
+                    {
+                        "id": "",
+                        "name": "Jane Doe"
+                    }
+                ]
+            },
+            {
+                "side": 2,
+                "players": [
+                    {
+                        "id": "p-1002",
+                        "name": "John Doe"
+                    }
+                ]
+            }
+        ],
+        "result": {
+            "outcome": "won",
+            "winner_side": 2,
+            "legs": [
+                1,
+                3
+            ],
+            "sets": null,
+            "set_scores": null,
+            "set_winners": null
+        },
+        "legs": [
+            {
+                "leg": 1,
+                "set": null,
+                "starter_side": 1,
+                "winner_side": 2,
+                "ended_by": "checkout",
+                "visits": [
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 140,
+                        "remaining": 361,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 85,
+                        "remaining": 416,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 5
+                            },
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 45,
+                        "remaining": 316,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 5
+                            },
+                            {
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 60,
+                        "remaining": 356,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 41,
+                        "remaining": 275,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 1
+                            },
+                            {
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 45,
+                        "remaining": 311,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 5
+                            },
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 140,
+                        "remaining": 135,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 125,
+                        "remaining": 186,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 5
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 85,
+                        "remaining": 50,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 5
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 81,
+                        "remaining": 105,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 1
+                            },
+                            {
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 28,
+                        "remaining": 22,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 25
+                            },
+                            {
+                                "score": 3
+                            },
+                            {
+                                "score": 0
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 105,
+                        "remaining": 0,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 1
+                            },
+                            {
+                                "score": 54
+                            },
+                            {
+                                "score": 50
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "leg": 2,
+                "set": null,
+                "starter_side": 2,
+                "winner_side": 2,
+                "ended_by": "checkout",
+                "visits": [
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 140,
+                        "remaining": 361,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 140,
+                        "remaining": 361,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 66,
+                        "remaining": 295,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 5
+                            },
+                            {
+                                "score": 1
+                            },
+                            {
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 81,
+                        "remaining": 280,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 1
+                            },
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 62,
+                        "remaining": 233,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 1
+                            },
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 1
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 26,
+                        "remaining": 254,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 1
+                            },
+                            {
+                                "score": 5
+                            },
+                            {
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 140,
+                        "remaining": 93,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 85,
+                        "remaining": 169,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 5
+                            },
+                            {
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 64,
+                        "remaining": 29,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 3
+                            },
+                            {
+                                "score": 1
+                            },
+                            {
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 125,
+                        "remaining": 44,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 5
+                            },
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 29,
+                        "remaining": 0,
+                        "bust": false,
+                        "darts_thrown": 2,
+                        "darts": [
+                            {
+                                "score": 19
+                            },
+                            {
+                                "score": 10
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "leg": 3,
+                "set": null,
+                "starter_side": 1,
+                "winner_side": 1,
+                "ended_by": "checkout",
+                "visits": [
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 45,
+                        "remaining": 456,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 5
+                            },
+                            {
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 100,
+                        "remaining": 401,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 70,
+                        "remaining": 386,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 5
+                            },
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 5
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 125,
+                        "remaining": 276,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 5
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 140,
+                        "remaining": 246,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 140,
+                        "remaining": 136,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 140,
+                        "remaining": 106,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 85,
+                        "remaining": 51,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 5
+                            },
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 100,
+                        "remaining": 6,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 36,
+                        "remaining": 15,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 7
+                            },
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 9
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 6,
+                        "remaining": 0,
+                        "bust": false,
+                        "darts_thrown": 1,
+                        "darts": [
+                            {
+                                "score": 6
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "leg": 4,
+                "set": null,
+                "starter_side": 2,
+                "winner_side": 2,
+                "ended_by": "checkout",
+                "visits": [
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 45,
+                        "remaining": 456,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 5
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 70,
+                        "remaining": 431,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 5
+                            },
+                            {
+                                "score": 5
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 66,
+                        "remaining": 390,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 5
+                            },
+                            {
+                                "score": 1
+                            },
+                            {
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 140,
+                        "remaining": 291,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 100,
+                        "remaining": 290,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 100,
+                        "remaining": 191,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 140,
+                        "remaining": 150,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 60
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 45,
+                        "remaining": 146,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 5
+                            },
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 45,
+                        "remaining": 105,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 5
+                            },
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 100,
+                        "remaining": 46,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 60
+                            },
+                            {
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 59,
+                        "remaining": 46,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 19
+                            },
+                            {
+                                "score": 20
+                            }
+                        ]
+                    },
+                    {
+                        "side": 1,
+                        "player": {
+                            "id": "p-1001"
+                        },
+                        "score": 39,
+                        "remaining": 7,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 13
+                            },
+                            {
+                                "score": 6
+                            }
+                        ]
+                    },
+                    {
+                        "side": 2,
+                        "player": {
+                            "id": "p-1002"
+                        },
+                        "score": 46,
+                        "remaining": 0,
+                        "bust": false,
+                        "darts_thrown": 3,
+                        "darts": [
+                            {
+                                "score": 20
+                            },
+                            {
+                                "score": 0
+                            },
+                            {
+                                "score": 26
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    "_expect": {
+        "code": "invalid_message",
+        "base": "22"
+    }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="ODMP">
+  <title>ODMP</title>
+  <style>
+    .ink { fill: none; stroke: #13293d; }
+    .hit { fill: #e5383b; }
+    @media (prefers-color-scheme: dark) { .ink { stroke: #e8eef3; } }
+  </style>
+  <!-- open target: two rings with a gap where the three darts of a visit fly in -->
+  <path class="ink" stroke-width="6" d="M55.56 21.01A26 26 0 1 1 42.99 8.44"/>
+  <path class="ink" stroke-width="5" d="M46.50 25.24A16 16 0 1 1 38.76 17.50"/>
+  <circle class="hit" cx="32" cy="32" r="5"/>
+  <circle class="hit" cx="38.54" cy="25.46" r="1.8"/>
+  <circle class="hit" cx="46.67" cy="17.33" r="2.2"/>
+  <circle class="hit" cx="55.33" cy="8.67" r="2.6"/>
+</svg>

@@ -1,0 +1,18 @@
+{
+    "protocol": "odmp/1",
+    "type": "player.create",
+    "sent_at": "2026-11-12T19:03:00Z",
+    "source": {
+        "client": "example-sender",
+        "version": "1.0.0",
+        "device": "board-4"
+    },
+    "payload": {
+        "name": "  ",
+        "external_id": "scorer-7"
+    },
+    "_expect": {
+        "code": "invalid_message",
+        "base": "21"
+    }
+}

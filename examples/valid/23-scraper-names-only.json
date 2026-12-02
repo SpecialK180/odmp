@@ -1,0 +1,57 @@
+{
+    "protocol": "odmp/1",
+    "type": "match.completed",
+    "sent_at": "2026-11-12T19:50:00Z",
+    "source": {
+        "client": "display-scraper",
+        "version": "1.0.0",
+        "device": "board-4"
+    },
+    "payload": {
+        "match_id": "37693cfc-7480-49e4-9d87-b8c7d8b9aacd",
+        "revision": 1,
+        "played_at": "2026-11-12T19:00:00Z",
+        "ended_at": "2026-11-12T19:45:00Z",
+        "detail_level": "result",
+        "game": {
+            "format": "first_to",
+            "legs_to_win": 3,
+            "start_score": 501,
+            "in": "straight",
+            "out": "double",
+            "bull": "25_50",
+            "max_legs": null,
+            "sets_to_win": null,
+            "max_rounds": null
+        },
+        "sides": [
+            {
+                "side": 1,
+                "players": [
+                    {
+                        "name": "Zoë R."
+                    }
+                ]
+            },
+            {
+                "side": 2,
+                "players": [
+                    {
+                        "name": "jane d."
+                    }
+                ]
+            }
+        ],
+        "result": {
+            "outcome": "won",
+            "winner_side": 2,
+            "legs": [
+                1,
+                3
+            ],
+            "sets": null,
+            "set_scores": null,
+            "set_winners": null
+        }
+    }
+}

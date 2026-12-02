@@ -1,0 +1,736 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:odmp:1:message",
+  "title": "ODMP 1.0 message from sender to receiver",
+  "description": "Format of the messages of sections 5 to 8 and 12: members, types and value ranges. It does not cover the checks of section 9, rule 7, the identity of players (section 7.4), the numbering of sides, the I-JSON rules of section 5 and the capabilities of a receiver. Integers are written without fraction (section 5). Where this schema and PROTOCOL.md differ, PROTOCOL.md applies.",
+  "type": "object",
+  "required": [
+    "protocol",
+    "type",
+    "sent_at",
+    "source",
+    "payload"
+  ],
+  "properties": {
+    "protocol": {
+      "const": "odmp/1"
+    },
+    "type": {
+      "enum": [
+        "match.updated",
+        "match.completed",
+        "match.corrected",
+        "match.deleted",
+        "player.create"
+      ]
+    },
+    "sent_at": {
+      "$ref": "#/$defs/timestamp"
+    },
+    "source": {
+      "$ref": "#/$defs/source"
+    },
+    "payload": {
+      "type": "object"
+    }
+  },
+  "$defs": {
+    "timestamp": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d{1,6})?(Z|[+-]\\d{2}:\\d{2})$"
+    },
+    "uuid": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "client",
+        "version"
+      ],
+      "properties": {
+        "client": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "pattern": "^[^\\x00-\\x1F\\x7F]*$"
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "pattern": "^[^\\x00-\\x1F\\x7F]*$"
+        },
+        "device": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "pattern": "^[^\\x00-\\x1F\\x7F]*$"
+        },
+        "system": {
+          "type": "string",
+          "pattern": "^[^\\x00-\\x1F\\x7F]*$"
+        }
+      }
+    },
+    "deletion": {
+      "type": "object",
+      "required": [
+        "match_id",
+        "revision"
+      ],
+      "properties": {
+        "match_id": {
+          "$ref": "#/$defs/uuid"
+        },
+        "revision": {
+          "$ref": "#/$defs/revision"
+        }
+      }
+    },
+    "match": {
+      "type": "object",
+      "required": [
+        "match_id",
+        "revision",
+        "played_at",
+        "detail_level",
+        "game",
+        "sides",
+        "result"
+      ],
+      "properties": {
+        "match_id": {
+          "$ref": "#/$defs/uuid"
+        },
+        "revision": {
+          "$ref": "#/$defs/revision"
+        },
+        "played_at": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "ended_at": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "event": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500,
+          "pattern": "^[^\\x00-\\x1F\\x7F]*$"
+        },
+        "match_number": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "pattern": "^[^\\x00-\\x1F\\x7F]*$"
+        },
+        "fixture_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "pattern": "^[^\\x00-\\x1F\\x7F]*$"
+        },
+        "ranked": {
+          "type": "boolean"
+        },
+        "detail_level": {
+          "enum": [
+            "result",
+            "visits",
+            "throws"
+          ]
+        },
+        "game": {
+          "$ref": "#/$defs/game"
+        },
+        "sides": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/side"
+          }
+        },
+        "result": {
+          "$ref": "#/$defs/result"
+        },
+        "legs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/leg"
+          }
+        },
+        "checkout_stats": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/checkoutStat"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "detail_level": {
+                "enum": [
+                  "visits",
+                  "throws"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "legs"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "detail_level": {
+                "const": "throws"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "legs": {
+                "items": {
+                  "properties": {
+                    "visits": {
+                      "items": {
+                        "required": [
+                          "darts"
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "game": {
+      "type": "object",
+      "required": [
+        "start_score",
+        "in",
+        "out",
+        "bull",
+        "format",
+        "legs_to_win",
+        "max_legs",
+        "sets_to_win",
+        "max_rounds"
+      ],
+      "properties": {
+        "start_score": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 9999
+        },
+        "in": {
+          "enum": [
+            "straight",
+            "double",
+            "master"
+          ]
+        },
+        "out": {
+          "enum": [
+            "straight",
+            "double",
+            "master"
+          ]
+        },
+        "bull": {
+          "enum": [
+            "25_50",
+            "50_50"
+          ]
+        },
+        "format": {
+          "enum": [
+            "best_of",
+            "first_to"
+          ]
+        },
+        "legs_to_win": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_legs": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "sets_to_win": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "max_rounds": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        }
+      }
+    },
+    "side": {
+      "type": "object",
+      "required": [
+        "side",
+        "players"
+      ],
+      "properties": {
+        "side": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "start_score": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 9999
+        },
+        "players": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/player"
+          }
+        }
+      }
+    },
+    "playerName": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80,
+      "pattern": "^(?=.*\\S)[^\\x00-\\x1F\\x7F]*$"
+    },
+    "player": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/playerName"
+        },
+        "external_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "^[^\\x00-\\x1F\\x7F]*$"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "^[^\\x00-\\x1F\\x7F]*$"
+        }
+      }
+    },
+    "playerRef": {
+      "type": "object",
+      "anyOf": [
+        {
+          "required": [
+            "name"
+          ]
+        },
+        {
+          "required": [
+            "external_id"
+          ]
+        },
+        {
+          "required": [
+            "id"
+          ]
+        }
+      ],
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/playerName"
+        },
+        "external_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "^[^\\x00-\\x1F\\x7F]*$"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "^[^\\x00-\\x1F\\x7F]*$"
+        }
+      }
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "outcome",
+        "winner_side",
+        "legs",
+        "sets",
+        "set_scores",
+        "set_winners"
+      ],
+      "properties": {
+        "outcome": {
+          "enum": [
+            "in_progress",
+            "won",
+            "drawn",
+            "abandoned"
+          ]
+        },
+        "winner_side": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "legs": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "sets": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "set_scores": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "set_winners": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1
+          }
+        }
+      }
+    },
+    "leg": {
+      "type": "object",
+      "required": [
+        "leg",
+        "set",
+        "starter_side",
+        "winner_side",
+        "ended_by",
+        "visits"
+      ],
+      "properties": {
+        "leg": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "set": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "starter_side": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "winner_side": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "ended_by": {
+          "enum": [
+            "checkout",
+            "round_limit",
+            "abandoned",
+            null
+          ]
+        },
+        "visits": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/visit"
+          }
+        }
+      }
+    },
+    "visit": {
+      "type": "object",
+      "required": [
+        "side",
+        "score",
+        "remaining",
+        "bust",
+        "darts_thrown"
+      ],
+      "properties": {
+        "side": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "player": {
+          "$ref": "#/$defs/playerRef"
+        },
+        "score": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 180
+        },
+        "remaining": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "bust": {
+          "type": "boolean"
+        },
+        "darts_thrown": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "darts": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/dart"
+          }
+        },
+        "open": {
+          "type": "boolean"
+        }
+      }
+    },
+    "dart": {
+      "type": "object",
+      "required": [
+        "score"
+      ],
+      "properties": {
+        "score": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 60
+        },
+        "sector": {
+          "enum": [
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5",
+            "S6",
+            "S7",
+            "S8",
+            "S9",
+            "S10",
+            "S11",
+            "S12",
+            "S13",
+            "S14",
+            "S15",
+            "S16",
+            "S17",
+            "S18",
+            "S19",
+            "S20",
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6",
+            "D7",
+            "D8",
+            "D9",
+            "D10",
+            "D11",
+            "D12",
+            "D13",
+            "D14",
+            "D15",
+            "D16",
+            "D17",
+            "D18",
+            "D19",
+            "D20",
+            "T1",
+            "T2",
+            "T3",
+            "T4",
+            "T5",
+            "T6",
+            "T7",
+            "T8",
+            "T9",
+            "T10",
+            "T11",
+            "T12",
+            "T13",
+            "T14",
+            "T15",
+            "T16",
+            "T17",
+            "T18",
+            "T19",
+            "T20",
+            "25",
+            "Bull",
+            "None"
+          ]
+        },
+        "coordinates": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "checkoutStat": {
+      "type": "object",
+      "required": [
+        "checkout_attempts",
+        "checkout_hits"
+      ],
+      "properties": {
+        "player": {
+          "$ref": "#/$defs/playerRef"
+        },
+        "side": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "checkout_attempts": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "checkout_hits": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "playerCreate": {
+      "type": "object",
+      "required": [
+        "name",
+        "external_id"
+      ],
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/playerName"
+        },
+        "external_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "^[^\\x00-\\x1F\\x7F]*$"
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "player.create"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/playerCreate"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "match.deleted"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/deletion"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "enum": [
+              "match.updated",
+              "match.completed",
+              "match.corrected"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/match"
+          }
+        }
+      }
+    }
+  ]
+}
